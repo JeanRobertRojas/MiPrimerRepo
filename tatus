@@ -1,0 +1,29 @@
+[33mcommit fd256bbb105d3449c6aa1a862375b1a583fc1761[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Jean Robert Rojas Jose <jeanrobertrojas06@icloud.com>
+Date:   Fri May 29 16:11:04 2026 -0400
+
+    Add last modified date to README
+
+[33mcommit ed84a1af92542be413c8a987828439dede2c6a94[m
+Author: Jean Robert Rojas Jose <jeanrobertrojas06@icloud.com>
+Date:   Fri May 29 16:10:29 2026 -0400
+
+    Add version info to greeting
+
+[33mcommit 20bc1d9c8e28b34cd2486143642105e140e2bb39[m
+Author: Jean Robert Rojas Jose <jeanrobertrojas06@icloud.com>
+Date:   Fri May 29 16:04:52 2026 -0400
+
+    add Saludo Classs with hello message
+
+[33mcommit 4ae3f32281caaf8bddfcf37f34c6579c4c5b0442[m
+Author: Jean Robert Rojas Jose <jeanrobertrojas06@icloud.com>
+Date:   Fri May 29 15:57:57 2026 -0400
+
+    add participant section to README
+
+[33mcommit c3e3640c0551d3598416d70ecd7e4436b7f6a3de[m
+Author: Jean Robert Rojas Jose <jeanrobertrojas06@icloud.com>
+Date:   Fri May 29 15:50:22 2026 -0400
+
+    iniciar Proyecto: taller de Git
